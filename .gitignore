@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.venv/
+venv/
+env/
+
+# Build outputs
+build/
+dist/
+*.spec~
+
+# Local data and exports
+*.xlsx
+*.xls
+*.csv
+*.json
+作业数据/
+课程数据/
+导出数据/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
